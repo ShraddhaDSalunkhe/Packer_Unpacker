@@ -5,7 +5,7 @@ public class CreateNewFile{
     {
         File fobj = new File(pathname:"Demo.txt");
 
-        fobj.createNewFile(); //Exception
+        fobj.createNewFile();   //Exception
         
     }
     
