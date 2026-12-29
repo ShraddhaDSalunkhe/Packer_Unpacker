@@ -1,7 +1,7 @@
 import java.io.*;
 import java.util.*;
 
-class program684
+class CopyPasteFile
 {   
     public static void main(String A[]) throws IOException
     {   
